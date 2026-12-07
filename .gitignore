@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+Datos/
+*.log
+.DS_Store
